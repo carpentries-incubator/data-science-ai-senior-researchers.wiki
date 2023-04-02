@@ -9,8 +9,8 @@
 00:10 | 4. AI for Data Insights | How is AI used with scientific research to gain insight into data?
 00:10 | 5. Problems with AI | What are the common pitfalls with using machine learning?
 00:10 | 6. Practical Considerations for Researchers | What considerations do I need to be aware of when conducting research with AI
-00:10 | Finish |  
-
+00:10 | Q&A |  
+04:00 | Course ends
 
 
 # Suggested
