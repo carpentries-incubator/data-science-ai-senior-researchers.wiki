@@ -25,3 +25,8 @@
 00:45 | 4. Ethics in Data Science and AI | Biases, Privacy concerns, Transparency, Accountability
 00:45 | 5. Practical Considerations for Researchers | examples of AI applications in Biomedical research, opportunities and limitations
 00:10 | Finish | xxx
+
+
+# Images
+
+- check which ones are applicable from https://github.com/alan-turing-institute/data-training-for-bioscience/tree/main/illustrations-from-review-sprint
